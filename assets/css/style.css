@@ -111,6 +111,10 @@ footer a{color:var(--line);margin-right:20px}
 .bgc small{display:block;white-space:pre-line;color:var(--mute);font-size:13.5px;line-height:1.45;margin-top:2px}
 .bgc a{color:var(--line);text-decoration:none;border-bottom:1px solid transparent}
 .bgc a:hover,.bgc a:focus-visible{border-bottom-color:var(--line)}
+.bgc a.bgproj{display:inline-block;margin-top:6px;font-size:13px;font-weight:500;border-bottom-color:rgba(127,232,255,.45)}
+.bgc a.bgproj:hover,.bgc a.bgproj:focus-visible{border-bottom-color:var(--line)}
+.card a.bgback{color:var(--line);text-decoration:none;border-bottom:1px dashed rgba(127,232,255,.45);display:inline-block;margin:-2px 0 10px;font-size:13px;font-weight:500}
+.card a.bgback:hover,.card a.bgback:focus-visible{border-bottom-color:var(--line)}
 .bgd{margin-top:8px}
 .bgd summary{cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--line);list-style:none;user-select:none}
 .bgd summary::-webkit-details-marker{display:none}
